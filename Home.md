@@ -1,1 +1,3 @@
-Welcome to the hautestuff wiki!
+Welcome to the HauteStuff wiki!
+
+
