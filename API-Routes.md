@@ -23,3 +23,10 @@ This website uses the following api routes.
   * GET /api/photos/:id/comments
   * POST /api/photos/:id/comments
   * DELETE /api/comments/:id
+
+## Favorites 
+Currently still in progress!
+
+## Albums
+Currently still in progress!
+
