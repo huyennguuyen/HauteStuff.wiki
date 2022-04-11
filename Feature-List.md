@@ -11,15 +11,14 @@
 * All users can view other users’ albums 
 
 # Comments
+Currently still in progress!
 * Logged in users can comment on other user’s pictures
 * Logged in users can edit their own comments
 * Logged in users can delete their own comments
 
 # Favorites
+Currently still in progress!
 * Logged in users can favorite other user’s photos
 * Logged in users can unfavorite other user’s photos
 
-## Bonus Features
 
-# Follows
-* Users can follow other users
