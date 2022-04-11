@@ -5,10 +5,10 @@ This website uses the following api routes.
 ## Session/User
 
 * Unregistered users can login, signup, and then logout. 
- * GET /api/session
- * POST /api/session
- * POST /api/users
- * DELETE /api/session
+  * GET /api/session
+  * POST /api/session
+  * POST /api/users
+  * DELETE /api/session
 
 ## Photos
 *  Logged in users can post, edit, delete, and read a photo
